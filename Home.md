@@ -25,6 +25,8 @@ And the following encoders:
 - GZip [Deflate compression]
 - BZip2 [compression]
 
+##[API](http://brendan-duncan.github.io/#archive/archive)
+
 ##Sample
 
 Extract the contents of a Zip file, and encode the contents as a BZip2 
