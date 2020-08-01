@@ -2,7 +2,7 @@
 
 [![Build Status](https://drone.io/github.com/brendan-duncan/archive/status.png)](https://drone.io/github.com/brendan-duncan/archive/latest)
 
-##Overview
+## Overview
 
 A Dart library to encode and decode various archive and compression formats.
 
@@ -25,9 +25,9 @@ And the following encoders:
 - GZip [Deflate compression]
 - BZip2 [compression]
 
-##[API](http://brendan-duncan.github.io/#archive/archive)
+## [API](http://brendan-duncan.github.io/#archive/archive)
 
-##Sample
+## Sample
 
 Extract the contents of a Zip file, and encode the contents as a BZip2 
 compressed Tar file:
